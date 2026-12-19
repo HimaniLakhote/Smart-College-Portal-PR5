@@ -106,6 +106,7 @@ function renderHeader(headerBox) {
   });
 }
 
+//asynchronous function with try and catch block
 // department links in the dropdown come from departments.json
 async function fillDropdown(menu) {
   try {
